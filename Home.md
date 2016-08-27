@@ -8,3 +8,7 @@ Currently It supports
 Inmemory also provide following inbuild data maintain methods
 * One time data retrival
 * Time refresh data retrival
+
+Configuration Document
+[Configuration](https://github.com/mrppa/InMemory/wiki/Configuration)
+
