@@ -4,7 +4,7 @@ Currently It supports
 * Delimated Flat File(Including CSV)
 * Microsoft Excel Open XML document(XLSX)
 * Flat files
+
 Inmemory also provide following inbuild data maintain methods
 * One time data retrival
 * Time refresh data retrival
-Configure Documentation
